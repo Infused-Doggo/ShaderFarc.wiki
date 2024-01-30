@@ -11,15 +11,15 @@ Ensure you have the following components installed and set up before working wit
 Follow these steps to set up your scene for the materials:
 
 1. **Load ShaderFarc.x:**
-   - [ShaderFarc.x](https://github.com/Infused-Doggo/ShaderFarc/blob/main/-%20Add-on/ShaderFarc.x). (Included in "- Add-on")
+   - [ShaderFarc.x](https://github.com/Infused-Doggo/ShaderFarc/blob/main/-%20Add-on/ShaderFarc.x). `(Included in "- Add-on")`
    - Integrate ShaderFarc.x into your scene for post-processing used for enhancing the graphic aspect (Subsurface Scattering and Aniso).
 
 2. **Load #ToneMap_Controller.pmx:**
-   - [#ToneMap_Controller.pmx](https://github.com/Infused-Doggo/ShaderFarc/blob/main/%23ToneMap_Controller.pmx). (Already Included)
+   - [#ToneMap_Controller.pmx](https://github.com/Infused-Doggo/ShaderFarc/blob/main/%23ToneMap_Controller.pmx). `(Already Included)`
    - Add #ToneMap_Controller.pmx to your scene to enable post-processing features such as gamma, exposure, and saturation adjustments.
 
 3. **Optional: Load #ShaderFarc_Controller.pmx:**
-   - [#ShaderFarc_Controller.pmx](https://github.com/Infused-Doggo/ShaderFarc/blob/main/%23ShaderFarc_Controller.pmx). (Already Included)
+   - [#ShaderFarc_Controller.pmx](https://github.com/Infused-Doggo/ShaderFarc/blob/main/%23ShaderFarc_Controller.pmx). `(Already Included)`
    - Optionally add #ShaderFarc_Controller.pmx to your scene; it currently rotates the IBL Direction and meant to have morphs for easy shader manipulation.
 
 ## Configurations
@@ -36,7 +36,7 @@ The `"- Header"` file encompasses additional settings that allow for fine-tuning
 
 - **SHADER_TYPE** Select any of the shaders available.
 
-- **PMX_Color** Select any of the shaders available.
+- **PMX_Color** Overwrite Diffuse, Ambient, Specular (RGB) and Shininess from the PMX.
 
 //====== General: ======//
 - **Diffuse** Diffuse values.

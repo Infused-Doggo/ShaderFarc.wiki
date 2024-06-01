@@ -1,4 +1,3 @@
-## Material
 
 - **SHADER_TYPE** Select any of the shaders available.
 
